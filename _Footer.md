@@ -1,4 +1,1 @@
-
-Copyright, 2018
-
-László Hegedűs
+All rights reserved, László Hegedűs, 2018
